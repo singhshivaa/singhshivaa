@@ -33,7 +33,7 @@
 
 ## 🧑‍💻 About Me
 
-I'm a **DevOps & Cloud Engineer** with **1.6+ years of hands-on experience**, focused on building automated, scalable and secure cloud infrastructure.
+I'm a **DevOps & Cloud Engineer** with **2+ years of hands-on experience**, focused on building automated, scalable and secure cloud infrastructure.
 
 My core expertise revolves around:
 
